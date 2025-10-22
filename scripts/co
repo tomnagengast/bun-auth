@@ -1,0 +1,2 @@
+#!/usr/bin/env bash
+codex --yolo 'run `bash prime.sh`'

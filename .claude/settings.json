@@ -1,0 +1,15 @@
+{
+  "includeCoAuthoredBy": false,
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "prime.sh"
+          }
+        ]
+      }
+    ]
+  }
+}
